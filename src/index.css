@@ -497,3 +497,83 @@ body {
       0 0 10px rgba(139, 92, 246, 0.4);
   }
 }
+/* TOGGLE CODE */
+.dark {
+
+  background: linear-gradient(
+    to bottom,
+    #0f172a,
+    #111827,
+    #020617
+  );
+
+  color: white;
+
+  min-height: 100vh;
+}
+.light {
+
+  background: #f8fafc;
+
+  color: #0f172a;
+
+  min-height: 100vh;
+}
+.theme-btn {
+
+  background-color: transparent;
+
+  border: 1px solid #8b5cf6;
+
+  color: white;
+
+  padding: 10px 16px;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.theme-btn:hover {
+
+  background-color: #8b5cf6;
+}
+
+.light .navbar {
+
+  background-color: rgba(255, 255, 255, 0.8);
+
+  border-bottom: 1px solid #cbd5e1;
+}
+.light .nav-links a {
+
+  color: #0f172a;
+}
+
+.light .skill-card,
+.light .project-card,
+.light .stat-card {
+
+  background-color: white;
+
+  color: #0f172a;
+
+  box-shadow:
+    0 0 10px rgba(0,0,0,0.1);
+}
+.light p {
+
+  color: #334155;
+}
+.light .secondary-btn {
+
+  color: #0f172a;
+
+  border: 1px solid #8b5cf6;
+}
+.light .theme-btn {
+
+  color: #0f172a;
+}
